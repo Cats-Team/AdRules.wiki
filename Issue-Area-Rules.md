@@ -20,6 +20,7 @@ For the issue you choose, follow these guidelines:
 
 ### **Support Tools:**
 - **AdGuard** for Android/iOS/Windows/Mac
+- **AdGuardHome**
 - **Mosdns**
 - **smartDNS**
 - **mihomo**
